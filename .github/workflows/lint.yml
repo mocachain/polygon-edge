@@ -19,7 +19,7 @@ on:  # yamllint disable-line rule:truthy
 
 jobs:
   golangci_lint:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       - name: Install Go
         uses: actions/setup-go@v3

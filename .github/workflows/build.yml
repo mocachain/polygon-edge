@@ -12,7 +12,7 @@ on:  # yamllint disable-line rule:truthy
 jobs:
   go_build:
     name: Polygon Edge
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     outputs:
       build_output_failure: ${{ steps.edge_build_failure.outputs.build_output }}
     steps:
@@ -46,7 +46,7 @@ jobs:
 
   go_build_reproducibility:
     name: Verify Build Reproducibility
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     continue-on-error: true
     steps:
       - name: Checkout code

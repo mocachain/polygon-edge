@@ -5,10 +5,10 @@ on:  # yamllint disable-line rule:truthy
     inputs:
       runner:
         description: The runner to execute on
-        default: 'ubuntu-latest'
+        default: 'ubuntu-26.04'
         type: choice
         options:
-          - ubuntu-latest
+          - ubuntu-26.04
           - loadtester
       environment:
         description: The environment to run against
@@ -82,7 +82,7 @@ jobs:
       
       - name: Install xk6
         run: |
-          go install go.k6.io/xk6/cmd/xk6@latest
+          go install go.k6.io/xk6/cmd/xk6@v1.5.3
           xk6 build --with github.com/distribworks/xk6-ethereum@v1.0.3
       
       - name: Install JQ

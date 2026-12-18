@@ -11,7 +11,7 @@ COPY . .
 
 RUN make build
 
-FROM alpine:latest AS runner
+FROM alpine:3.25 AS runner
 
 RUN apk --no-cache add ca-certificates jq
 

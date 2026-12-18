@@ -30,7 +30,7 @@ jobs:
     environment:
       name: testnet
       url: https://rpc.us-east-1.tn.testing.psdk.io/
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       - name: Download Polygon Edge Artifact
         uses: actions/download-artifact@v3

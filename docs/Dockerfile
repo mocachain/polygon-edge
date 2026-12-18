@@ -1,4 +1,4 @@
-FROM node:26-alpine AS node
+FROM node:26.15.1-alpine AS node
 
 FROM python:3.9-alpine
 

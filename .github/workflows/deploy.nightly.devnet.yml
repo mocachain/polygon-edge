@@ -53,7 +53,7 @@ on:  # yamllint disable-line rule:truthy
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     environment: ${{ inputs.environment }}
     steps:
       - name: Checkout code
@@ -98,7 +98,7 @@ jobs:
       - name: Install ansible / botocore / boto3
         run: |
           python3 -m pip install --user ansible
-          python3 -m pip install boto3 botocore
+          python3 -m pip install boto3==1.45.3 botocore==1.45.3
       - name: Configure ansible for nightly build
         working-directory: ansible
         run: |
@@ -257,7 +257,7 @@ jobs:
     needs: [loadtest1, loadtest2]
     if: always()
     name: Destroy Nightly Build
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     environment: ${{ inputs.environment }}
     steps:
       - name: Checkout code

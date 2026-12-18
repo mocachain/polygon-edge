@@ -58,7 +58,7 @@ jobs:
  
   notification:
     name: Nightly Notifications
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     needs: [build, test, e2e, e2eibft, property, fuzz, loadtest]
     if: success() || failure()
     steps:

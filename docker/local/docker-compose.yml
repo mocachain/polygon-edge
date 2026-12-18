@@ -3,7 +3,7 @@ version: '3.9'
 services:
   ## RUN ROOTCHAIN
   rootchain:
-    image: ghcr.io/0xpolygon/go-ethereum-console:latest
+    image: ghcr.io/0xpolygon/go-ethereum-console@sha256:6aad124b6775b96d05c94850dcafde45911f7bb2b473328dc4a792b1ffb2bdb6
     container_name: polygon-edge-rootchain
     command: [
       "--dev",
